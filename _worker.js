@@ -276,6 +276,7 @@ async function renderProduct(env, origin, p) {
     })
     .on('body', { element(el) { el.setAttribute('class', ((el.getAttribute('class') || '') + ' ssr-product').trim()); } })
     .on(HERO_SELECTOR, { element(el) { el.before(seoBlock, { html: true }); } })
+    .on(HERO_SELECTOR + ' h1', { element(el) { el.tagName = 'div'; } })
     .transform(new Response(shell.body, { status: 200, headers: htmlHeaders() }));
 
   return rewritten;
@@ -354,6 +355,7 @@ async function pageResponse(env, origin, { title, desc, path, ld, article, mode 
 
     .on('body', { element(el) { el.setAttribute('class', ((el.getAttribute('class') || '') + ' ' + (mode === 'cat' ? 'ssr-cat' : 'ssr-page')).trim()); } })
     .on(HERO_SELECTOR, { element(el) { el.before(article, { html: true }); } })
+    .on(HERO_SELECTOR + ' h1', { element(el) { el.tagName = 'div'; } })
     .transform(new Response(shell.body, { status: 200, headers: htmlHeaders() }));
 }
 
