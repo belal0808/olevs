@@ -1,7 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /admin
-Disallow: /cart
-Disallow: /order
-
-Sitemap: https://olevs.bd/sitemap.xml
