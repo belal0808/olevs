@@ -866,9 +866,9 @@ const firebaseConfig = {
   appId: "1:512191316644:web:b02d934ed9e6addb0c5c31"
 };
 
-// ⚠️ ছবি আপলোডের Cloudflare Worker ও R2 bucket-এর লিংক বসান
-const WORKER_URL = 'PASTE_WORKER_URL';
-const R2_PUBLIC_URL = 'PASTE_R2_PUBLIC_URL';
+// ছবি আপলোড: সব সাইটের জন্য একই Worker ও একই R2 bucket (my-images); olevs-এর ছবি যায় olevs-products/ ফোল্ডারে
+const WORKER_URL = 'https://orange-rice-1d8d.belalh38.workers.dev';
+const R2_PUBLIC_URL = 'https://pub-1cd5393914464c01a6504f184433858b.r2.dev';
 const R2_FOLDER = 'olevs-products';
 const SITE_URL = 'https://olevs.bd';
 
