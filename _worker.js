@@ -18,7 +18,7 @@ const BRAND = 'OLEVS';
 const SITE_NAME = 'OLEVS.BD';
 const TITLE_SUFFIX = 'OLEVS.BD'; // index.html-এর JS-এর সাথে মিল রাখতে
 const LOGO = SITE + '/assets/icon-512.png'; // Google-এর জন্য স্কয়ার লোগো
-const OG_IMAGE = SITE + '/assets/og-image.png'; // প্রোডাক্টে ছবি না থাকলে শেয়ার প্রিভিউ
+const OG_IMAGE = SITE + '/assets/og-image-v2.png'; // প্রোডাক্টে ছবি না থাকলে শেয়ার প্রিভিউ
 const CACHE_MS = 5 * 60 * 1000; // প্রোডাক্ট লিস্ট ৫ মিনিট ক্যাশ
 
 // প্রোডাক্ট কনটেন্ট হিরো সেকশনের ঠিক আগে বসবে (index.html-এর হিরোর ক্লাস)
