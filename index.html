@@ -23,7 +23,7 @@
 <meta property="og:title" content="OLEVS Watch Price in Bangladesh | OLEVS.BD">
 <meta property="og:description" content="100% original OLEVS watches in Bangladesh. Best price, cash on delivery, 1 year warranty.">
 <meta property="og:url" content="https://olevs.bd/">
-<meta property="og:image" content="https://olevs.bd/assets/og-image.png">
+<meta property="og:image" content="https://olevs.bd/assets/og-image-v2.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:type" content="image/png">
@@ -32,7 +32,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="OLEVS.BD - Original OLEVS Watches">
 <meta name="twitter:description" content="100% original OLEVS watches in Bangladesh. Cash on delivery.">
-<meta name="twitter:image" content="https://olevs.bd/assets/og-image.png">
+<meta name="twitter:image" content="https://olevs.bd/assets/og-image-v2.png">
 
 <script type="application/ld+json">
 {
@@ -45,7 +45,7 @@
       "alternateName": "OLEVS Bangladesh",
       "url": "https://olevs.bd/",
       "logo": "https://olevs.bd/assets/icon-512.png",
-      "image": "https://olevs.bd/assets/og-image.png",
+      "image": "https://olevs.bd/assets/og-image-v2.png",
       "email": "sales@olevs.bd",
       "address": {
         "@type": "PostalAddress",
@@ -874,7 +874,7 @@ const SITE_URL = 'https://olevs.bd';
 
 const OLEVS_LOGO_URL = SITE_URL + "/assets/logo.png";
 const OLEVS_ICON_URL = SITE_URL + "/assets/icon-192.png";
-const OLEVS_OG_URL = SITE_URL + "/assets/og-image.png";
+const OLEVS_OG_URL = SITE_URL + "/assets/og-image-v2.png";
 const OLEVS_LOGO = "/assets/logo.png";
 document.getElementById('siteLogo').src = OLEVS_LOGO;
 
@@ -1461,7 +1461,7 @@ function waDirect(id){
   const sel=document.getElementById('csel-'+id); const colName=sel?sel.value:(getColors(m)[0]||{}).name||'';
   const finalPrice = getFinalPrice(m); const savings = getSavings(m);
   let priceText = hasDiscount(m) ? `৳${finalPrice} (was ৳${m.price}, save ৳${savings})` : `৳${m.price}`;
-  const msg = `Hello OLEVS.BD Team,\nI want to buy this watch from your website:\n\n⌚ Model: ${PRODUCT_BRAND} ${cleanModelName(m)}\n🎨 Color: ${colName}\n💵 Price: ${priceText}\n\n🔗 https://olevs.bd\nPlease help me with the details and delivery.`;
+  const msg = `Hello OLEVS.BD Team,\nI want to buy this watch from your website:\n\nModel: ${PRODUCT_BRAND} ${cleanModelName(m)}\nColor: ${colName}\nPrice: ${priceText}\n\nhttps://olevs.bd\nPlease help me with the details and delivery.`;
   window.open('https://wa.me/'+WA_NUMBER+'?text='+encodeURIComponent(msg),'_blank');
 }
 function openOrder(id){
