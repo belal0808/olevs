@@ -47,8 +47,20 @@
       "logo": "https://olevs.bd/assets/icon-512.png",
       "image": "https://olevs.bd/assets/og-image-v2.png",
       "email": "sales@olevs.bd",
-      "address": {"@type":"PostalAddress","streetAddress":"S.R. Ghari Bhavan, 60 Patuatuly Road","addressLocality":"Dhaka","postalCode":"1100","addressCountry":"BD"},
-      "contactPoint": {"@type":"ContactPoint","telephone":"+8801917080000","contactType":"customer service","areaServed":"BD","availableLanguage":["Bengali","English"]}
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "S.R. Ghari Bhavan, 60 Patuatuly Road",
+        "addressLocality": "Dhaka",
+        "postalCode": "1100",
+        "addressCountry": "BD"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+8801917080000",
+        "contactType": "customer service",
+        "areaServed": "BD",
+        "availableLanguage": ["Bengali","English"]
+      }
     },
     {
       "@type": "WebSite",
@@ -77,7 +89,7 @@ a{color:inherit;text-decoration:none}
 img{max-width:100%;display:block}
 
 /* ===== HEADER ===== */
-header{position:sticky;top:0;z-index:50;background:rgba(245,248,252,.95);backdrop-filter:blur(14px);border-bottom:1px solid var(--border-soft);display:flex;align-items:center;justify-content:space-between;padding:10px 20px;gap:12px;flex-wrap:wrap}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--border-soft);display:flex;align-items:center;justify-content:space-between;padding:10px 20px;gap:12px;flex-wrap:wrap}
 .logo{position:relative;display:flex;align-items:center;justify-content:center;cursor:pointer;height:58px;width:96px;overflow:hidden;border-radius:8px;background:#fff;padding:4px;user-select:none}
 .logo img{height:100%;width:100%;object-fit:contain;max-width:none;display:block}
 
@@ -138,24 +150,6 @@ header{position:sticky;top:0;z-index:50;background:rgba(245,248,252,.95);backdro
 
 .empty{text-align:center;padding:80px 20px}
 .empty-icon{font-size:52px;margin-bottom:16px;opacity:.5}
-
-/* ===== FOOTER ===== */
-footer{background:#0E1A2B;color:#D8E2EE;padding:40px 20px;margin-top:80px;border-top:3px solid var(--gold)}
-footer .fgrid{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:32px}
-footer h4{color:var(--gold-light);font-size:13px;letter-spacing:1.5px;margin-bottom:14px;text-transform:uppercase;font-weight:600}
-footer p,footer a{font-size:12.5px;opacity:.8;line-height:1.9}
-footer a:hover{opacity:1;color:var(--gold-light)}
-footer .copy{text-align:center;margin-top:32px;padding-top:20px;border-top:1px solid #1F2E43;font-size:11px;opacity:.6;letter-spacing:.5px}
-
-.fl2{max-width:1180px;margin:0 auto 24px;padding-bottom:24px;border-bottom:1px solid rgba(128,128,128,.28);text-align:center}
-.fl2 .fl-h{font-size:12px;letter-spacing:1.2px;text-transform:uppercase;opacity:.65;margin:0 0 12px;font-weight:600}
-.fl-chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:22px}
-.fl-chips a{padding:8px 17px;border:1px solid rgba(128,128,128,.42);border-radius:999px;font-size:13.5px;font-weight:600;text-decoration:none;color:inherit;opacity:.92;line-height:1.4;transition:.2s}
-.fl-chips a:hover{opacity:1;background:rgba(255,255,255,.06)}
-.fl-list{display:grid;grid-template-columns:repeat(2,1fr);gap:2px 12px;max-width:520px;margin:0 auto;list-style:none;padding:0}
-.fl-list a{display:block;padding:10px 6px;font-size:14px;text-align:center;border-radius:10px;text-decoration:none;color:inherit;font-weight:600;opacity:.92;line-height:1.5}
-.fl-list a:hover{opacity:1;text-decoration:underline;background:rgba(255,255,255,.06)}
-@media(min-width:700px){.fl-list{grid-template-columns:repeat(3,1fr);max-width:720px}}
 
 /* ===== FABs ===== */
 .fab{position:fixed;right:18px;bottom:18px;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(37,211,102,.35);z-index:60;transition:.2s}
@@ -291,29 +285,29 @@ textarea.input{resize:vertical;min-height:80px}
 
 /* ===== HERO ===== */
 .hero{background:linear-gradient(135deg,var(--gold-soft) 0%,#D3E1F0 100%);border-bottom:1px solid var(--border)}
-.hero-inner{max-width:1180px;margin:0 auto;padding:52px 20px 44px;text-align:center}
+.hero-inner{max-width:1180px;margin:0 auto;padding:46px 20px 40px;text-align:center}
 .hero-badge{display:inline-flex;align-items:center;gap:6px;background:linear-gradient(135deg,var(--gold-deep),var(--gold));color:#fff;font-size:11.5px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;padding:7px 18px;border-radius:999px;margin-bottom:16px;box-shadow:0 4px 14px rgba(15,61,122,.28)}
 .hero-badge::before{content:'✦';font-size:12px}
 .hero h1{font-size:clamp(22px,4.6vw,44px);line-height:1.3;font-weight:700;letter-spacing:-.5px;color:var(--text);max-width:880px;margin:0 auto}
 .hero h1 span{color:var(--gold-deep)}
 .hero p.sub{font-size:clamp(13px,2.2vw,17px);color:var(--muted);margin:14px auto 0;max-width:680px;line-height:1.7}
-.hero-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}
-.hero-cta .btn-gold,.hero-cta .btn-wa{padding:14px 30px;font-size:15px}
+.hero-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.hero-cta .btn-gold,.hero-cta .btn-wa{padding:13px 28px;font-size:14.5px}
 .hero-chips{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:900px;margin:26px auto 0}
 .hero-chip{background:rgba(255,255,255,.85);border:1px solid var(--gold-light);border-radius:14px;padding:12px 8px;text-align:center;font-size:12.5px;font-weight:600;color:var(--text);line-height:1.35;display:flex;flex-direction:column;align-items:center;gap:5px}
 .hero-chip .ico{font-size:20px;line-height:1}
 .hero-chip small{display:block;font-weight:400;font-size:10.5px;color:var(--muted)}
 
-.info-sec{max-width:1180px;margin:56px auto 0;padding:0 20px}
+.info-sec{max-width:1180px;margin:50px auto 0;padding:0 20px}
 .info-sec h2{font-size:clamp(18px,3.4vw,28px);text-align:center;margin-bottom:22px}
 .info-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .info-card{background:#fff;border:1px solid var(--border-soft);border-radius:20px;padding:22px 20px;text-align:center;box-shadow:0 1px 2px rgba(26,35,50,.03)}
 .info-card b{display:block;font-size:28px;margin-bottom:8px}
-.info-card h3{font-size:16px;margin-bottom:6px}
-.info-card p{font-size:13.5px;color:var(--muted);line-height:1.7}
+.info-card h3{font-size:15.5px;margin-bottom:6px}
+.info-card p{font-size:13px;color:var(--muted);line-height:1.7}
 
 /* ===== BLOG HOME ===== */
-.blog-sec{max-width:1180px;margin:56px auto 0;padding:0 20px}
+.blog-sec{max-width:1180px;margin:50px auto 0;padding:0 20px}
 .blog-sec h2{font-size:clamp(18px,3.4vw,26px);text-align:center;margin-bottom:22px;font-weight:700}
 .blog-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
 .blog-card{background:#fff;border:1px solid var(--border-soft);border-radius:18px;overflow:hidden;cursor:pointer;transition:.25s;display:flex;flex-direction:column}
@@ -335,15 +329,6 @@ textarea.input{resize:vertical;min-height:80px}
 .blog-post-body li{margin-bottom:6px}
 .blog-post-body strong{font-weight:700;color:var(--gold-deep)}
 .blog-post-body a{color:var(--gold-deep);font-weight:600;text-decoration:underline}
-
-/* ===== SKELETON ===== */
-.skel{background:linear-gradient(90deg,#EEF2F7 25%,#E3EAF2 50%,#EEF2F7 75%);background-size:200% 100%;animation:skelShine 1.4s linear infinite;border-radius:12px}
-@keyframes skelShine{0%{background-position:200% 0}100%{background-position:-200% 0}}
-.skel-card{background:var(--card);border:1px solid var(--border-soft);border-radius:20px;padding:14px;display:flex;flex-direction:column;gap:12px}
-.skel-card .skel.img{width:100%;height:220px;border-radius:14px}
-.skel-card .skel.line{height:14px;border-radius:6px}
-.skel-card .skel.line.sm{width:60%;margin:0 auto}
-.skel-card .skel.btn{height:38px;border-radius:999px;flex:1}
 
 /* ===== BANNERS ===== */
 .bn-sec{max-width:1280px;margin:14px auto 0;padding:0 14px}
@@ -372,7 +357,6 @@ textarea.input{resize:vertical;min-height:80px}
 .bn-prev-box{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px}
 .bn-prev-box>div{flex:1;min-width:200px}
 .bn-prev-box img{width:100%;border-radius:10px;border:1px solid var(--border);display:block;background:#fff}
-.bn-prev-box .empty{border:1px dashed var(--border);border-radius:10px;padding:26px 10px;text-align:center;color:var(--muted-2);font-size:12px}
 
 /* ===== PRODUCT MODAL ===== */
 .sticky-bar{position:sticky;bottom:-24px;margin:16px -24px -24px;background:#fff;border-top:2px solid var(--gold-soft);padding:12px 20px;display:grid;grid-template-columns:auto 1fr 1fr;gap:8px;align-items:center;box-shadow:0 -6px 20px rgba(15,25,45,.06);border-radius:0 0 22px 22px}
@@ -415,6 +399,31 @@ textarea.input{resize:vertical;min-height:80px}
 .color-block .cb-imgs .ci .mv{position:absolute;bottom:2px;left:2px;display:flex;gap:2px}
 .color-block .cb-imgs .ci .mv button{position:static;width:18px;height:18px;font-size:9px}
 
+/* ===== NEW OLEVS FOOTER (Naviforce style, Navy/Gold) ===== */
+.ol-footer{background:#0E1A2B;color:#D8E2EE;padding:0 0 26px;margin-top:64px;border-top:3px solid var(--gold)}
+.ol-footer-inner{max-width:1180px;margin:0 auto;padding:24px 20px 0}
+.ol-f-top{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:16px 0 20px;border-bottom:1px solid rgba(168,196,222,.18);font-size:12.5px;line-height:1.7}
+.ol-f-top div{display:flex;flex-direction:column;gap:2px;color:#C9D8EA}
+.ol-f-top b{color:#fff;font-weight:700;font-size:13px}
+.ol-f-cards{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:20px 0}
+.ol-f-card{background:#14243A;border:1px solid #233854;border-radius:18px;padding:20px}
+.ol-f-card h4{font-size:14px;font-weight:700;color:#fff;margin-bottom:14px;display:flex;align-items:center;gap:8px;letter-spacing:.2px}
+.ol-f-card h4 .dot{width:9px;height:9px;border-radius:50%;background:var(--gold-light);display:inline-block;flex-shrink:0}
+.ol-cat-chips{display:flex;flex-wrap:wrap;gap:9px}
+.ol-cat-chips a{background:#fff;color:#1A2332;padding:8px 16px;border-radius:999px;font-size:12.5px;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:6px;transition:.2s}
+.ol-cat-chips a:hover{background:var(--gold-light);color:#072956;transform:translateY(-1px)}
+.ol-help-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.ol-help-grid a{background:#1B2E47;border:1px solid #2C4464;color:#D8E2EE;padding:11px 13px;border-radius:11px;font-size:12.5px;font-weight:600;text-decoration:none;display:flex;justify-content:space-between;align-items:center;gap:8px;transition:.2s;line-height:1.4}
+.ol-help-grid a:hover{background:#223B5A;border-color:var(--gold-light);color:#fff}
+.ol-help-grid a span.arr{color:var(--gold-light);font-size:15px;font-weight:700;flex-shrink:0}
+.ol-f-seo{background:#14243A;border:1px solid #233854;border-radius:18px;padding:22px;margin-bottom:20px}
+.ol-f-seo h3{font-size:16px;font-weight:700;color:#fff;margin-bottom:10px;letter-spacing:.1px}
+.ol-f-seo p{font-size:12.8px;color:#B8C8DC;line-height:1.85;margin-bottom:14px}
+.ol-seo-tags{display:flex;flex-wrap:wrap;gap:8px}
+.ol-seo-tags span{background:rgba(15,61,122,.55);border:1px solid rgba(168,196,222,.35);color:#DCE8F5;font-size:11.5px;font-weight:600;padding:6px 13px;border-radius:8px;letter-spacing:.2px}
+.ol-f-copy{text-align:center;padding-top:16px;border-top:1px solid rgba(168,196,222,.18);font-size:11.5px;color:#93A6BC;letter-spacing:.3px}
+.ol-f-copy a{color:var(--gold-light);text-decoration:underline}
+
 /* ===== SSR content (worker inject করে) ===== */
 .ssr-article{max-width:760px;margin:0 auto;padding:22px 16px 28px;text-align:center}
 .ssr-article h1{font-size:clamp(20px,4vw,30px);margin:10px 0 14px}
@@ -424,11 +433,11 @@ textarea.input{resize:vertical;min-height:80px}
 .ssr-article a{color:var(--gold-deep);font-weight:600}
 .ssr-article .ssr-back{display:inline-block;font-size:13px;margin-bottom:6px}
 body.ssr-product .ssr-article{display:block!important}
-body.ssr-product .hero,body.ssr-product .wrap,body.ssr-product .info-sec,body.ssr-product .bn-sec,body.ssr-product .blog-sec{display:none}
+body.ssr-product .hero,body.ssr-product .wrap,body.ssr-product .info-sec,body.ssr-product .bn-sec,body.ssr-product .blog-sec,body.ssr-product .ol-footer{display:none}
 
 .pg-main,.cat-intro{display:none;max-width:860px;margin:0 auto;padding:16px 14px 6px}
 body.ssr-page .pg-main,body.ssr-cat .cat-intro{display:block!important}
-body.ssr-page .hero,body.ssr-page .wrap,body.ssr-page .info-sec,body.ssr-page .bn-sec,body.ssr-page .blog-sec,body.ssr-cat .hero,body.ssr-cat .info-sec,body.ssr-cat .bn-sec,body.ssr-cat .blog-sec{display:none}
+body.ssr-page .hero,body.ssr-page .wrap,body.ssr-page .info-sec,body.ssr-page .bn-sec,body.ssr-page .blog-sec,body.ssr-page .ol-footer,body.ssr-cat .hero,body.ssr-cat .info-sec,body.ssr-cat .bn-sec,body.ssr-cat .blog-sec,body.ssr-cat .ol-footer{display:none}
 .pg-crumb{font-size:13px;color:var(--muted);margin:2px 2px 14px;line-height:1.6}
 .pg-crumb a{color:var(--gold-deep);text-decoration:none;font-weight:600}
 .pg-head{background:linear-gradient(135deg,var(--gold-soft),#fff);border:1px solid var(--border);border-radius:20px;padding:24px 18px 22px;text-align:center;margin-bottom:16px}
@@ -467,7 +476,6 @@ body.cat-ready .cat-ssr-list{display:none}
 .pg-more{margin:6px 0 22px;text-align:center}
 .pg-more h3{font-size:13px;color:var(--muted);margin:0 0 8px;font-weight:600;letter-spacing:.4px}
 .pg-more a{display:inline-block;margin:4px 3px;padding:8px 15px;border:1px solid var(--border);border-radius:999px;background:#fff;color:var(--text);font-size:13.5px;text-decoration:none;font-weight:600}
-@media(max-width:480px){.pg-row{flex-direction:column;gap:2px}.pg-row span{width:auto}.pg-card{padding:16px 14px 10px}}
 
 /* ===== MOBILE ===== */
 @media(max-width:700px){
@@ -487,12 +495,12 @@ body.cat-ready .cat-ssr-list{display:none}
   .card-select{font-size:11.5px;padding:6px 9px;max-width:130px}
   .card-actions button{padding:8px 2px;font-size:10.5px;gap:3px;letter-spacing:-.2px;border-radius:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .card-actions svg{width:12px;height:12px;min-width:12px}
-  .hero-inner{padding:26px 14px 22px}
+  .hero-inner{padding:24px 14px 20px}
   .hero h1{font-size:20px;line-height:1.35}
   .hero p.sub{font-size:12.5px;line-height:1.55;margin-top:10px}
-  .hero-cta{gap:8px;margin-top:16px;flex-wrap:nowrap}
+  .hero-cta{gap:8px;margin-top:14px;flex-wrap:nowrap}
   .hero-cta .btn-gold,.hero-cta .btn-wa{flex:1;padding:11px 8px;font-size:13px;white-space:nowrap}
-  .hero-chips{grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
+  .hero-chips{grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
   .hero-chip{padding:9px 6px;font-size:11.5px;border-radius:12px}
   .hero-chip .ico{font-size:17px}
   .hero-chip small{font-size:10px}
@@ -500,7 +508,7 @@ body.cat-ready .cat-ssr-list{display:none}
   .info-grid{grid-template-columns:1fr 1fr;gap:10px}
   .info-card{padding:14px 10px;border-radius:14px}
   .info-card b{font-size:22px;margin-bottom:4px}
-  .info-card h3{font-size:13.5px}
+  .info-card h3{font-size:13px}
   .info-card p{font-size:11.5px;line-height:1.55}
   .blog-sec{margin-top:32px;padding:0 14px}
   .blog-grid{grid-template-columns:1fr;gap:14px}
@@ -536,6 +544,21 @@ body.cat-ready .cat-ssr-list{display:none}
   .bn-btn{font-size:14px;padding:10px 22px}
   #cats{gap:7px;overflow-x:auto;padding-bottom:6px;flex-wrap:nowrap!important;margin-bottom:8px}
   #cats .pill{padding:7px 14px;font-size:12px;white-space:nowrap;flex-shrink:0}
+  .pg-row{flex-direction:column;gap:2px}
+  .pg-row span{width:auto}
+  .pg-card{padding:16px 14px 10px}
+  /* Footer mobile */
+  .ol-f-top{grid-template-columns:1fr 1fr;gap:10px;font-size:11.5px;padding:14px 0 16px}
+  .ol-f-top b{font-size:12px}
+  .ol-f-cards{grid-template-columns:1fr;gap:12px;margin:14px 0}
+  .ol-f-card{padding:15px;border-radius:14px}
+  .ol-help-grid{grid-template-columns:1fr;gap:7px}
+  .ol-help-grid a{padding:10px 12px;font-size:12px}
+  .ol-f-seo{padding:16px;border-radius:14px}
+  .ol-f-seo h3{font-size:14px}
+  .ol-f-seo p{font-size:12px;line-height:1.7}
+  .ol-seo-tags span{font-size:10.5px;padding:5px 10px}
+  .ol-footer-inner{padding:20px 14px 0}
 }
 
 @media print{
@@ -616,35 +639,71 @@ body.cat-ready .cat-ssr-list{display:none}
   <div class="blog-grid" id="blogHomeGrid"></div>
 </section>
 
-<footer>
-  <div class="fgrid">
-    <div><h4>OLEVS.BD</h4><p>বাংলাদেশে অরিজিনাল OLEVS ঘড়ির বিশ্বস্ত অনলাইন স্টোর।<br>সেরা দাম, ক্যাশ অন ডেলিভারি।<br>১ বছরের অফিসিয়াল ওয়ারেন্টি।</p></div>
-    <div><h4>Contact</h4><p>📞 01917080000<br>✉️ sales@olevs.bd<br>🕒 Sat-Thu: 10AM - 8PM<br>Friday: Closed</p></div>
-    <div><h4>Address</h4><p>🏬 S.R. Ghari Bhavan<br>60 Patuatuly Road<br>Dhaka 1100, Bangladesh</p></div>
-    <div><h4>QUICK LINKS</h4><p><b style="color:var(--gold-light)">ONLY OLEVS</b><br><a href="https://wa.me/8801917080000" target="_blank">WhatsApp Chat</a><br>Delivery: Dhaka 1-2 Days, Outside 3-4 Days<br>Dhaka ৳80 / Outside ৳130<br>7 Days Return</p></div>
-  </div>
-  <div class="fl2">
-    <div class="fl-h">ক্যাটেগরি</div>
-    <div class="fl-chips">
-      <a href="/category/mens" data-fcat="Mens">Mens</a>
-      <a href="/category/women" data-fcat="Women">Women</a>
-      <a href="/category/business" data-fcat="Business">Business</a>
-      <a href="/category/sports" data-fcat="Sports">Sports</a>
-      <a href="/category/smart" data-fcat="Smart">Smart</a>
-      <a href="/category/couple" data-fcat="Couple">Couple</a>
-      <a href="/category/kids" data-fcat="Kids">Kids</a>
+<!-- ===== NEW OLEVS FOOTER (Naviforce style) ===== -->
+<footer class="ol-footer">
+  <div class="ol-footer-inner">
+    <div class="ol-f-top">
+      <div>
+        <b>💵 Cash on Delivery Available</b>
+        <span>হাতে পেয়ে টাকা দিন</span>
+      </div>
+      <div>
+        <b>🕒 Sat-Thu: 10AM - 8PM</b>
+        <span>Friday: Closed</span>
+      </div>
+      <div>
+        <b>📍 Dhaka 1100, Bangladesh</b>
+        <span>S.R. Ghari Bhavan, 60 Patuatuly Road</span>
+      </div>
+      <div>
+        <b>🚚 Cash on Delivery</b>
+        <span>🔁 7 Days Return • ৳80 Dhaka / ৳130 Outside</span>
+      </div>
     </div>
-    <div class="fl-h">সহায়তা</div>
-    <ul class="fl-list">
-      <li><a href="/about">আমাদের সম্পর্কে</a></li>
-      <li><a href="/delivery-and-return">ডেলিভারি ও রিপ্লেসমেন্ট</a></li>
-      <li><a href="/warranty">ওয়ারেন্টি</a></li>
-      <li><a href="/contact">যোগাযোগ</a></li>
-      <li><a href="/privacy">প্রাইভেসি পলিসি</a></li>
-      <li><a href="/terms">শর্তাবলি</a></li>
-    </ul>
+
+    <div class="ol-f-cards">
+      <div class="ol-f-card">
+        <h4><span class="dot"></span> জনপ্রিয় ক্যাটেগরি</h4>
+        <div class="ol-cat-chips">
+          <a href="/category/mens" data-fcat="Mens">⌚ Men's Watch BD</a>
+          <a href="/category/women" data-fcat="Women">⌚ Women's Watch</a>
+          <a href="/category/business" data-fcat="Business">⌚ Business Watch</a>
+          <a href="/category/sports" data-fcat="Sports">⌚ Sports Watch</a>
+          <a href="/category/smart" data-fcat="Smart">⌚ Smart Watch</a>
+          <a href="/category/couple" data-fcat="Couple">⌚ Couple Watch</a>
+          <a href="/category/kids" data-fcat="Kids">⌚ Kids Watch</a>
+        </div>
+      </div>
+      <div class="ol-f-card">
+        <h4>📋 সহায়তা ও তথ্য</h4>
+        <div class="ol-help-grid">
+          <a href="/about"><span>আমাদের সম্পর্কে (About Us)</span><span class="arr">›</span></a>
+          <a href="/delivery-and-return"><span>ডেলিভারি ও রিপ্লেসমেন্ট</span><span class="arr">›</span></a>
+          <a href="/warranty"><span>ই-ওয়ারেন্টি পলিসি</span><span class="arr">›</span></a>
+          <a href="/contact"><span>যোগাযোগ ও হোয়াটসঅ্যাপ</span><span class="arr">›</span></a>
+          <a href="/privacy"><span>প্রাইভেসি পলিসি</span><span class="arr">›</span></a>
+          <a href="/terms"><span>শর্তাবলি ও রিটার্ন নিয়ম</span><span class="arr">›</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="ol-f-seo">
+      <h3>OLEVS Watch Price in Bangladesh — 100% Original Watch Store BD</h3>
+      <p>বাংলাদেশে অরিজিনাল OLEVS ঘড়ি কেনার জন্য OLEVS.BD একটি বিশেষায়িত অনলাইন শপ। আমরা শুধুমাত্র OLEVS ব্র্যান্ডের ঘড়ি বিক্রি করি—অন্য কোনো ব্র্যান্ডের সাথে মিশ্রণ নেই। সব ঘড়িতে ১ বছরের অফিসিয়াল ই-ওয়ারেন্টি, ৭ দিনের রিপ্লেসমেন্ট গ্যারান্টি এবং সারা বাংলাদেশে ক্যাশ অন ডেলিভারি সুবিধা রয়েছে। ঢাকার মধ্যে ১-২ দিনে (৮০৳) এবং ঢাকার বাইরে ২-৪ দিনে (১৩০৳) হোম ডেলিভারি।</p>
+      <div class="ol-seo-tags">
+        <span>OLEVS Watch Price BD</span>
+        <span>Original OLEVS Men's Watch</span>
+        <span>OLEVS Leather Watch Bangladesh</span>
+        <span>OLEVS Chain Watch BD</span>
+        <span>OLEVS Official E-Warranty</span>
+        <span>Cash on Delivery Watch BD</span>
+      </div>
+    </div>
+
+    <div class="ol-f-copy">
+      © 2026 OLEVS.BD — সর্বস্বত্ব সংরক্ষিত — ১০০% অরিজিনাল OLEVS ঘড়ি
+    </div>
   </div>
-  <div class="copy">© 2026 OLEVS.BD — সর্বস্বত্ব সংরক্ষিত — ১০০% অরিজিনাল OLEVS ঘড়ি</div>
 </footer>
 
 <button id="upArrow" class="up-arrow" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="উপরে যান" aria-label="Scroll to top">↑</button>
@@ -655,7 +714,8 @@ body.cat-ready .cat-ssr-list{display:none}
 
 <!-- MODALS -->
 <div id="orderModal" class="modal"><div class="modal-card"><h3 id="orderTitle" style="font-size:19px;font-weight:600">Order</h3><div id="orderBody"></div></div></div>
-<div id="invoiceModal" class="modal"><div class="modal-card">
+
+<div id="invoiceModal" class="modal"><div class="modal-card" style="max-width:580px">
   <div id="invoiceBody"></div>
   <div class="no-print inv-actions">
     <button class="btn-dark" onclick="printInvoice()">🖨️ Print</button>
@@ -664,7 +724,9 @@ body.cat-ready .cat-ssr-list{display:none}
   </div>
   <div class="no-print" style="margin-top:10px"><button class="pill" style="width:100%" onclick="closeModal('invoiceModal')">Close</button></div>
 </div></div>
+
 <div id="productModal" class="modal"><div class="modal-card" style="max-width:580px"><div id="productBody"></div></div></div>
+
 <div id="cartModal" class="modal"><div class="modal-card" style="max-width:560px">
   <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px">
     <h3 style="font-size:19px;font-weight:600">🛒 Your Cart</h3>
@@ -672,6 +734,7 @@ body.cat-ready .cat-ssr-list{display:none}
   </div>
   <div id="cartBody"></div>
 </div></div>
+
 <div id="customerHistoryModal" class="modal"><div class="modal-card" style="max-width:560px">
   <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px">
     <h3 style="font-size:19px;color:var(--text)">👤 Customer History</h3>
@@ -679,12 +742,14 @@ body.cat-ready .cat-ssr-list{display:none}
   </div>
   <div id="customerHistoryBody"></div>
 </div></div>
+
 <div id="blogPostModal" class="modal"><div class="modal-card" style="max-width:640px">
   <div style="position:relative">
     <button class="pill" style="position:absolute;top:6px;right:6px;z-index:2" onclick="closeModal('blogPostModal');history.pushState(null,'','/')">✕</button>
   </div>
   <div id="blogPostBody"></div>
 </div></div>
+
 <div id="editOrderModal" class="modal"><div class="modal-card" style="max-width:500px">
   <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px">
     <h3 style="font-size:19px;color:var(--text)">✏️ Edit Order</h3>
@@ -882,10 +947,19 @@ body.cat-ready .cat-ssr-list{display:none}
 
     <div id="tab-reviews" class="admin-tab-content">
       <div class="admin-card">
-        <h4 style="display:flex;justify-content:space-between;align-items:center"><span>Pending Reviews (<span id="revPendingCount">0</span>)</span><button class="pill" onclick="listenReviews()">Refresh</button></h4>
+        <h4 style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+          <span>Pending Reviews (<span id="revPendingCount">0</span>)</span>
+          <div style="display:flex;gap:6px;flex-wrap:wrap">
+            <button class="pill" onclick="seedAutoReviews()">✨ Auto Reviews (২টি/প্রোডাক্ট)</button>
+            <button class="pill" onclick="listenReviews()">Refresh</button>
+          </div>
+        </h4>
         <div class="upload-hint" style="margin-top:10px">📥 CSV Import — কলাম: <code>productId, model, phone, name, rating, text, verified(0/1), approve(0/1)</code></div>
-        <input type="file" id="revCsvFile" accept=".csv" style="display:none" onchange="importReviewsCSV(this)">
-        <button class="btn-gold" style="margin-top:10px" onclick="document.getElementById('revCsvFile').click()">CSV ফাইল বাছুন</button>
+        <div style="margin-top:10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+          <input type="file" id="revCsvFile" accept=".csv" style="display:none" onchange="importReviewsCSV(this)">
+          <button class="btn-gold" onclick="document.getElementById('revCsvFile').click()">CSV ফাইল বাছুন</button>
+          <label style="display:flex;align-items:center;gap:6px;font-size:12.5px;cursor:pointer"><input type="checkbox" id="revCsvAutoApprove"> Auto Approve</label>
+        </div>
         <div id="revImportStatus" style="margin-top:10px;font-size:12.5px"></div>
         <div id="pendingReviewList" style="margin-top:14px"></div>
       </div>
@@ -915,8 +989,9 @@ body.cat-ready .cat-ssr-list{display:none}
           <input id="blogExcerpt" class="input" placeholder="সংক্ষিপ্ত বিবরণ (ঐচ্ছিক)" maxlength="200">
           <select id="blogStatus" class="input"><option value="draft">Draft</option><option value="published">Published</option></select>
         </div>
-        <div style="margin-top:14px;display:flex;gap:10px">
+        <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
           <button class="btn-gold" onclick="saveBlog()">Save Blog</button>
+          <button class="pill" onclick="seedDefaultBlogs()">📚 ৪টি ডিফল্ট ব্লগ যোগ করুন</button>
           <button class="pill" id="blogCancelBtn" style="display:none" onclick="cancelBlogEdit()">Cancel</button>
         </div>
         <div id="blogStatusMsg" style="margin-top:10px;font-size:13px"></div>
@@ -1338,8 +1413,7 @@ function render(){
       <div class="card-info">
         <div class="card-title" onclick="openProduct('${esc(m._id)}')" itemprop="name">${PRODUCT_BRAND} ${esc(cleanModelName(m))}</div>
         <div class="card-cat" style="font-size:11.5px;color:var(--muted);margin-top:3px;letter-spacing:.3px">${esc(m.cat)}</div>
-        ${m.desc ? `<div class="card-desc">${esc(m.desc)}</div>` : ''}
-        <div style="margin-top:12px;display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+        <div style="margin-top:10px;display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
           <meta itemprop="priceCurrency" content="BDT">
           <meta itemprop="price" content="${finalPrice}">
           ${priceHTML}
@@ -1367,7 +1441,7 @@ function updateCardImg(id){
 
 function renderFooterCats(){
   const has = new Set((models||[]).map(m=>String(m.cat||'').trim().toLowerCase()));
-  document.querySelectorAll('.fl-chips a[data-fcat]').forEach(a=>{
+  document.querySelectorAll('.ol-cat-chips a[data-fcat]').forEach(a=>{
     a.style.display = (!(models||[]).length || has.has(a.dataset.fcat.toLowerCase())) ? '' : 'none';
   });
 }
@@ -1799,78 +1873,154 @@ function waDirect(id, colorName){
 }
 
 // ============================================================
-//  INVOICE
+//  INVOICE + E-WARRANTY CARD (Naviforce style → OLEVS Theme)
 // ============================================================
+function fmtBnDate(d){
+  try{
+    const dt = d instanceof Date ? d : new Date(d);
+    if(isNaN(dt.getTime())) return '';
+    return dt.toLocaleDateString('en-GB', { day:'2-digit', month:'short', year:'numeric' });
+  }catch(e){ return ''; }
+}
+function addOneYear(d){
+  const dt = d instanceof Date ? new Date(d) : new Date(d);
+  dt.setFullYear(dt.getFullYear() + 1);
+  return dt;
+}
+function getOrderDateObj(o){
+  const d = parseOrderDate(o);
+  return d || new Date();
+}
+function getWarrantyNo(o){
+  const seed = String(o.inv || o._id || Date.now());
+  let num = '';
+  for(let i=0;i<seed.length;i++) num += seed.charCodeAt(i);
+  return 'EW-OL-' + String(Number(num) % 1000000).padStart(6,'0');
+}
+
 function showInvoice(){
   if(!currentInvoice) return;
   const o = currentInvoice;
-  const items = o.items && o.items.length ? o.items : [{ model:o.model, color:o.color, qty:o.qty||1, price:o.finalPrice||o.price||0 }];
+  const items = o.items && o.items.length
+    ? o.items
+    : [{ model:o.model, color:o.color, qty:o.qty||1, price:o.finalPrice||o.price||0 }];
+
+  const orderDate = getOrderDateObj(o);
+  const validFrom = fmtBnDate(orderDate);
+  const validUntil = fmtBnDate(addOneYear(orderDate));
+  const wNo = getWarrantyNo(o);
+
   const html = `
-    <div style="text-align:center;margin-bottom:14px">
-      <img src="${OLEVS_LOGO}" alt="OLEVS.BD" style="height:64px;margin:0 auto 8px;object-fit:contain">
-      <div style="font-weight:700;font-size:18px;color:var(--gold-deep)">OLEVS.BD</div>
-      <div style="font-size:11px;color:var(--muted)">Original OLEVS Watches • Bangladesh</div>
-      <div style="font-size:11px;color:var(--muted)">📞 01917080000 • olevs.bd</div>
+    <div style="background:#F4F8FD;border:1px solid var(--border);border-radius:14px;padding:12px 14px;font-size:13px;line-height:1.7;margin-bottom:14px">
+      <div><b>Phone:</b> ${esc(o.phone||'—')} <span style="color:var(--muted);font-size:11.5px">(এই ওয়ারেন্টি যাচাইয়ের নম্বর)</span></div>
+      <div><b>Address:</b> ${esc(o.addr||'—')}</div>
     </div>
-    <div style="border-top:2px solid var(--gold);border-bottom:2px solid var(--gold);padding:10px 0;margin-bottom:14px;display:flex;justify-content:space-between;font-size:12.5px">
-      <div><b>Invoice:</b> ${esc(o.inv||'—')}</div>
-      <div><b>Date:</b> ${esc(o.time||new Date().toLocaleDateString())}</div>
+
+    <div id="warrantyCard" style="border:2px solid var(--gold);border-radius:16px;background:#fff;overflow:hidden">
+      <div style="text-align:center;padding:18px 16px 14px;background:linear-gradient(135deg,#F5F8FC,#E8F0FA)">
+        <div style="font-size:12px;font-weight:800;color:var(--gold-deep);letter-spacing:1.6px">OLEVS.BD</div>
+        <div style="font-size:22px;font-weight:800;color:var(--text);letter-spacing:.8px;margin-top:2px">E-WARRANTY CARD</div>
+        <div style="font-size:13px;color:var(--muted);margin-top:2px">ই-ওয়ারেন্টি কার্ড</div>
+        <div style="display:inline-block;margin-top:10px;background:var(--gold);color:#fff;font-size:12.5px;font-weight:700;padding:6px 18px;border-radius:999px;letter-spacing:.3px">
+          🛡️ ১ বছরের অফিসিয়াল ই-ওয়ারেন্টি
+        </div>
+      </div>
+
+      <div style="padding:16px 16px 14px;font-size:13px">
+        <div><b>Warranty No:</b> ${esc(wNo)}</div>
+        <div style="margin-top:3px"><b>Valid From:</b> ${esc(validFrom)} &nbsp;•&nbsp; <b>Until:</b> ${esc(validUntil)}</div>
+
+        <table style="width:100%;border-collapse:collapse;margin-top:12px;font-size:12.5px">
+          <thead>
+            <tr style="background:var(--gold-soft)">
+              <th style="text-align:left;padding:8px 10px;border:1px solid var(--border);color:var(--gold-deep)">Product</th>
+              <th style="text-align:center;padding:8px 10px;border:1px solid var(--border);width:56px;color:var(--gold-deep)">Qty</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${items.map(it=>`
+              <tr>
+                <td style="padding:8px 10px;border:1px solid var(--border)">
+                  ${PRODUCT_BRAND} ${esc(cleanModelName({model:it.model}))}${it.color?' ('+esc(it.color)+')':''}
+                </td>
+                <td style="text-align:center;padding:8px 10px;border:1px solid var(--border);font-weight:700">${it.qty||1}</td>
+              </tr>
+            `).join('')}
+          </tbody>
+        </table>
+
+        <div style="margin-top:12px"><b>Customer:</b> ${esc(o.name||'—')}</div>
+        <div style="margin-top:2px"><b>Phone:</b> ${esc(o.phone||'—')} <span style="color:var(--muted);font-size:11.5px">(এই ওয়ারেন্টি যাচাইয়ের নম্বর)</span></div>
+
+        <div style="margin-top:12px;border:1px dashed var(--gold-light);background:var(--gold-soft);border-radius:12px;padding:11px 13px;font-size:12px;line-height:1.8">
+          <b style="color:var(--gold-deep)">ওয়ারেন্টির নিয়ম</b><br>
+          • মোবাইল নম্বর জানালে আমরা অর্ডার চেক করে ওয়ারেন্টি যাচাই করি।<br>
+          • ঘড়িতে ত্রুটি থাকলে ৭ দিনের মধ্যে রিপ্লেসমেন্ট, ডেলিভারি খরচ আমাদের।<br>
+          • বিস্তারিত শর্ত জানতে যোগাযোগ করুন।
+        </div>
+
+        <div style="margin-top:14px;text-align:center;font-size:11px;color:var(--muted);line-height:1.7">
+          WhatsApp / Call: 01917080000 • sales@olevs.bd<br>
+          এই ই-ওয়ারেন্টি মূল অর্ডার ইনভয়েসের সাথে যাবে • © 2026 OLEVS.BD
+        </div>
+      </div>
     </div>
-    <div style="font-size:12.5px;line-height:1.8;margin-bottom:12px">
-      <div><b>👤 নাম:</b> ${esc(o.name||'—')}</div>
-      <div><b>📞 ফোন:</b> ${esc(o.phone||'—')}</div>
-      <div><b>📍 ঠিকানা:</b> ${esc(o.addr||'—')}</div>
-      <div><b>🚚 এলাকা:</b> ${esc(o.area||'—')}</div>
-    </div>
-    <table style="width:100%;border-collapse:collapse;font-size:12.5px;margin-bottom:12px">
-      <thead>
-        <tr style="background:var(--gold-soft)">
-          <th style="text-align:left;padding:8px;border:1px solid var(--border)">প্রোডাক্ট</th>
-          <th style="text-align:center;padding:8px;border:1px solid var(--border)">Qty</th>
-          <th style="text-align:right;padding:8px;border:1px solid var(--border)">দাম</th>
-        </tr>
-      </thead>
-      <tbody>
-        ${items.map(it=>`
-          <tr>
-            <td style="padding:8px;border:1px solid var(--border)">${PRODUCT_BRAND} ${esc(cleanModelName({model:it.model}))}${it.color?' • '+esc(it.color):''}</td>
-            <td style="text-align:center;padding:8px;border:1px solid var(--border)">${it.qty||1}</td>
-            <td style="text-align:right;padding:8px;border:1px solid var(--border)">৳${(it.price||0)*(it.qty||1)}</td>
-          </tr>
-        `).join('')}
-      </tbody>
-    </table>
-    <div style="font-size:12.5px;line-height:1.9">
+
+    <div style="margin-top:12px;font-size:12.5px;line-height:1.9">
       <div class="total-row"><span>সাবটোটাল</span><span>৳${o.sub||0}</span></div>
       <div class="total-row"><span>ডেলিভারি চার্জ</span><span>৳${o.delivery||0}</span></div>
       <div class="total-row grand"><span>সর্বমোট</span><span>৳${o.total||0}</span></div>
     </div>
-    <div style="margin-top:14px;padding:10px;background:var(--gold-soft);border-radius:10px;font-size:11.5px;color:var(--muted);line-height:1.7">
-      ✅ ১ বছর ই-ওয়ারেন্টি • ৭ দিনে রিপ্লেসমেন্ট<br>
-      📦 ক্যাশ অন ডেলিভারি — ঘড়ি হাতে পেয়ে টাকা দিন<br>
-      📞 যেকোনো প্রশ্নে: 01917080000
-    </div>
   `;
+
   document.getElementById('invoiceBody').innerHTML = html;
   document.getElementById('invoiceModal').classList.add('open');
 }
-function printInvoice(){ window.print(); }
+
+function printInvoice(){
+  const html = document.getElementById('invoiceBody').innerHTML;
+  const w = window.open('', '_blank', 'width=700,height=900');
+  w.document.write(`<!DOCTYPE html><html><head><meta charset="utf-8"><title>E-Warranty - OLEVS.BD</title>
+    <style>
+      body{font-family:Inter,system-ui,Arial,sans-serif;padding:20px;color:#1A2332;line-height:1.55}
+      table{width:100%;border-collapse:collapse}
+      th,td{border:1px solid #D9E2EC;padding:8px 10px}
+      .total-row{display:flex;justify-content:space-between;padding:4px 0}
+      .total-row.grand{font-weight:700;border-top:1px dashed #D9E2EC;margin-top:6px;padding-top:8px;font-size:15px}
+      #warrantyCard{border:2px solid #0F3D7A;border-radius:16px;overflow:hidden}
+    </style></head><body>${html}</body></html>`);
+  w.document.close();
+  w.focus();
+  setTimeout(()=>{ w.print(); w.close(); }, 400);
+}
+
 async function downloadInvoicePDF(){
   try{
     const el = document.getElementById('invoiceBody');
     const opt = {
-      margin: 10, filename: `Invoice-${currentInvoice?.inv||'OLEVS'}.pdf`,
-      image:{ type:'jpeg', quality:0.98 },
-      html2canvas:{ scale:2, useCORS:true },
-      jsPDF:{ unit:'mm', format:'a4', orientation:'portrait' }
+      margin: 8,
+      filename: `E-Warranty-${currentInvoice?.inv || 'OLEVS'}.pdf`,
+      image: { type:'jpeg', quality:0.98 },
+      html2canvas: { scale:2, useCORS:true },
+      jsPDF: { unit:'mm', format:'a4', orientation:'portrait' }
     };
     await html2pdf().set(opt).from(el).save();
-  }catch(e){ showToast('PDF বানাতে সমস্যা: '+e.message,'err'); }
+  }catch(e){
+    showToast('PDF বানাতে সমস্যা: '+e.message,'err');
+  }
 }
+
 function shareInvoiceWhatsApp(){
   const o = currentInvoice; if(!o) return;
-  const text = `OLEVS.BD Invoice ${o.inv}\n\nনাম: ${o.name}\nফোন: ${o.phone}\nমোট: ৳${o.total}\n\nধন্যবাদ!`;
+  const wNo = getWarrantyNo(o);
+  const text = `OLEVS.BD — E-Warranty Card\n\nWarranty No: ${wNo}\nনাম: ${o.name||''}\nফোন: ${o.phone||''}\nমডেল: ${PRODUCT_BRAND} ${cleanModelName({model:o.model||''})}\nমোট: ৳${o.total||0}\n\nধন্যবাদ!`;
   window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`, '_blank');
+}
+
+function viewWarranty(id){
+  const o = orders.find(x=>x._id===id); if(!o) return;
+  currentInvoice = o;
+  showInvoice();
 }
 
 // ============================================================
@@ -2163,6 +2313,61 @@ async function moveBlog(id, dir){
     await db.collection(COLLECTION_BLOGS).doc(id).update({ order: b || a+1 });
     await db.collection(COLLECTION_BLOGS).doc(allBlogs[j]._id).update({ order: a || b-1 });
   }catch(e){ showToast('Fail: '+e.message,'err'); }
+}
+
+// 4টি ডিফল্ট ব্লগ সিড
+async function seedDefaultBlogs(){
+  if(!db || !currentUser){ showToast('Login করুন','err'); return; }
+  const defs = [
+    {
+      title: 'OLEVS ঘড়ি কেন অরিজিনাল স্টোর থেকে কিনবেন?',
+      slug: 'why-buy-olevs-original-store',
+      excerpt: 'OLEVS ঘড়ি কেনার আগে কী কী দেখবেন এবং কেন অরিজিনাল স্টোর থেকে কেনা নিরাপদ।',
+      body: `## OLEVS ঘড়ির পরিচিতি\nOLEVS বিশ্বের অন্যতম জনপ্রিয় ঘড়ির ব্র্যান্ড। বাংলাদেশে এটি ১০০% অরিজিনাল হিসেবে স্বীকৃত এবং এর ডিজাইন ও টেকসই মানের জন্য ক্রেতাদের মধ্যে ব্যাপক চাহিদা রয়েছে।\n\n## অরিজিনাল ও নকলের পার্থক্য\n- লোগো ও ব্র্যান্ডিং স্পষ্ট এবং নিখুঁতভাবে প্রিন্ট করা\n- মেশিনের নির্ভুলতা ও মসৃণ মুভমেন্ট\n- অফিসিয়াল ই-ওয়ারেন্টি ও সাপোর্ট\n- **কোনো সন্দেহ হলে মোবাইল নম্বর দিয়ে যাচাই করা যায়**\n\n## কেন OLEVS.BD?\nআমরা শুধুমাত্র OLEVS ঘড়ি বিক্রি করি, তাই ব্র্যান্ডের প্রতিটি মডেল সম্পর্কে আমাদের অভিজ্ঞতা বেশি। ক্যাশ অন ডেলিভারি ও ১ বছরের ই-ওয়ারেন্টি সবসময় নিশ্চিত।`,
+      status: 'published',
+      order: 1
+    },
+    {
+      title: 'OLEVS ঘড়ির যত্ন ও রক্ষণাবেক্ষণ: সহজ ৭টি টিপস',
+      slug: 'olevs-watch-care-tips',
+      excerpt: 'ঘড়ি দীর্ঘদিন নতুনের মতো রাখতে মেনে চলুন এই সহজ টিপসগুলো।',
+      body: `## পানিতে সাবধান\nসব ঘড়ি ওয়াটারপ্রুফ নয়। **পানিতে ডুবানোর আগে** ঘড়ির রেটিং দেখে নিন।\n\n## নিয়মিত পরিষ্কার\n- নরম কাপড় দিয়ে প্রতিদিন মুছুন\n- চামড়ার স্ট্র্যাপ পানি থেকে দূরে রাখুন\n- ধাতব ব্রেসলেট শুকনো কাপড়ে পালিশ করুন\n\n## স্ট্র্যাপ পরিবর্তন\nপ্রয়োজনে স্ট্র্যাপ বদলে নিন। নতুন স্ট্র্যাপে ঘড়ির লুক সম্পূর্ণ বদলে যাবে।`,
+      status: 'published',
+      order: 2
+    },
+    {
+      title: 'OLEVS মেনস ও ওমেনস ঘড়ির মধ্যে কোনটি আপনার জন্য?',
+      slug: 'olevs-mens-vs-womens-watch',
+      excerpt: 'পুরুষ ও নারীদের জন্য OLEVS-এর জনপ্রিয় মডেলগুলোর পার্থক্য ও পছন্দের গাইড।',
+      body: `## সাইজ ও ডিজাইন\nপুরুষদের ঘড়িতে সাধারণত বড় ডায়াল (৪০-৪৪ মিমি) আর নারীদের ঘড়িতে ছোট ও সূক্ষ্ম ডায়াল (২৮-৩৬ মিমি) থাকে।\n\n## স্টাইল\n- **মেনস:** চেইন ব্রেসলেট, লেদার স্ট্র্যাপ, ক্রোনোগ্রাফ\n- **ওমেনস:** স্লিম ডিজাইন, রোজ গোল্ড, স্ট্রাইন স্ট্র্যাপ\n\n## কোনটি বেছে নেবেন?\nদৈনন্দিন ব্যবহারে হালকা ও আরামদায়ক মডেল বেছে নিন। অফিসের জন্য ক্লাসিক লেদার স্ট্র্যাপ আর পার্টির জন্য মেটাল ব্রেসলেট ভালো।`,
+      status: 'published',
+      order: 3
+    },
+    {
+      title: 'ক্যাশ অন ডেলিভারিতে OLEVS ঘড়ি অর্ডার করার সম্পূর্ণ নিয়ম',
+      slug: 'olevs-cash-on-delivery-guide',
+      excerpt: 'ঢাকা ও ঢাকার বাইরে অর্ডার, ডেলিভারি চার্জ ও রিপ্লেসমেন্ট নিয়ম সহজ ভাষায়।',
+      body: `## অর্ডার করার ধাপ\n১. পছন্দের প্রোডাক্ট সিলেক্ট করুন\n২. কালার ও পরিমাণ বেছে নিন\n৩. নাম, মোবাইল ও ঠিকানা দিন\n৪. অর্ডার কনফার্ম করুন\n\n## ডেলিভারি চার্জ\n- **ঢাকার ভেতরে:** ৮০ টাকা (১-২ দিন)\n- **ঢাকার বাইরে:** ১৩০ টাকা (২-৪ দিন)\n\n## রিপ্লেসমেন্ট\nঘড়িতে ত্রুটি থাকলে ৭ দিনের মধ্যে রিপ্লেসমেন্ট পাবেন। ডেলিভারি খরচ আমাদের।`,
+      status: 'published',
+      order: 4
+    }
+  ];
+  let added = 0;
+  for(const d of defs){
+    try{
+      const ex = await db.collection(COLLECTION_BLOGS).where('slug','==',d.slug).limit(1).get();
+      if(ex.empty){
+        await db.collection(COLLECTION_BLOGS).add({
+          ...d,
+          cover: '',
+          createdAt: firebase.firestore.FieldValue.serverTimestamp(),
+          updatedAt: firebase.firestore.FieldValue.serverTimestamp()
+        });
+        added++;
+      }
+    }catch(e){ console.warn(e); }
+  }
+  showToast(added ? `✅ ${added}টি ডিফল্ট ব্লগ যোগ হয়েছে` : 'ব্লগগুলো আগেই আছে', 'ok');
 }
 
 // ============================================================
@@ -2580,7 +2785,7 @@ function renderOrders(){
         ).join('<br>')}
       </div>
       <div class="admin-btns" style="margin-top:10px">
-        <button class="pill" onclick="viewInvoice('${o._id}')">🧾 Invoice</button>
+        <button class="pill" onclick="viewInvoice('${o._id}')">🧾 E-Warranty</button>
         <button class="pill" onclick="showCustomerHistory('${o._id}')">👤 History</button>
         <button class="pill" onclick="openEditOrder('${o._id}')">✏️ Edit</button>
         <button class="pill" style="color:var(--danger);border-color:var(--danger)" onclick="deleteOrder('${o._id}')">🗑️ Delete</button>
@@ -2741,6 +2946,7 @@ async function importReviewsCSV(input){
     name: header.indexOf('name'), rating: header.indexOf('rating'), text: header.indexOf('text'),
     verified: header.indexOf('verified'), approve: header.indexOf('approve')
   };
+  const autoApprove = document.getElementById('revCsvAutoApprove')?.checked;
   let ok=0, fail=0;
   for(let i=1; i<lines.length; i++){
     const row = parseCSVLine(lines[i]);
@@ -2752,7 +2958,7 @@ async function importReviewsCSV(input){
       rating: Number(row[idx.rating]||5),
       text: (row[idx.text]||'').trim(),
       verified: (row[idx.verified]||'0').trim() === '1',
-      status: (row[idx.approve]||'0').trim() === '1' ? 'approved' : 'pending',
+      status: (autoApprove || (row[idx.approve]||'0').trim() === '1') ? 'approved' : 'pending',
       createdAt: firebase.firestore.FieldValue.serverTimestamp()
     };
     try{ await db.collection(COLLECTION_REVIEWS).add(doc); ok++; }
@@ -2760,6 +2966,48 @@ async function importReviewsCSV(input){
   }
   statusEl.innerHTML = `✅ ${ok} রিভিউ ইমপোর্ট${fail?' ❌ '+fail+' ফেইল':''}`;
   input.value = '';
+}
+
+// অটো রিভিউ সিড (২০+ ভিন্ন নাম/শহর, প্রতি প্রোডাক্টে ২টি)
+async function seedAutoReviews(){
+  if(!db || !currentUser){ showToast('Login করুন','err'); return; }
+  if(!models.length){ showToast('আগে প্রোডাক্ট যোগ করুন','err'); return; }
+  const names = ['রফিকুল ইসলাম','সাদিয়া আক্তার','তানভীর হাসান','মেহেদী হাসান','ফারহানা ইয়াসমিন','সাব্বির আহমেদ','নাসরিন সুলতানা','মোস্তাফিজুর রহমান','আরিফুল ইসলাম','জান্নাতুল ফেরদৌস','শাকিল খান','রুবেল মিয়া','তাসনিম জাহান','ইমরান হোসেন','মাহমুদা খাতুন','সোহেল রানা','রাশেদুল হক','নুসরাত জাহান','মিজানুর রহমান','শারমিন আক্তার','কামরুল হাসান','রেজাউল করিম','সুমাইয়া ইসলাম','হাসান মাহমুদ'];
+  const cities = ['ঢাকা','চট্টগ্রাম','সিলেট','রাজশাহী','খুলনা','বরিশাল','রংপুর','কুমিল্লা','নারায়ণগঞ্জ','গাজীপুর','ময়মনসিংহ','যশোর','দিনাজপুর','বগুড়া','ফরিদপুর'];
+  const texts = ['ঘড়িটি অনেক সুন্দর ও দেখতে প্রিমিয়াম লাগে।','মডেল অনুযায়ী কোয়ালিটি দুর্দান্ত, হাতে দারুণ মানায়।','ডায়ালের ফিনিশিং আর ডিজাইন দেখে মুগ্ধ হয়েছি।','যতটা আশা করেছিলাম তার চেয়েও ভালো লেগেছে।','একদম নতুনের মতো ফিনিশিং, পরিবারের সবাই পছন্দ করেছে।','দামের তুলনায় সেরা ঘড়ি, আবার নেব ইনশাআল্লাহ।','হালকা ও আরামদায়ক, সারাদিন পরে থাকা যায়।','রঙটা ছবির মতোই, দেখতে অসম্ভব সুন্দর।','প্রতিদিনের ব্যবহারের জন্য দারুণ একটি ঘড়ি।','বন্ধুদের কাছে দেখিয়ে সবাই জিজ্ঞেস করছে কোথা থেকে নিলাম।'];
+  let added = 0, skipped = 0;
+  const startTs = Date.now() - 90 * 24 * 60 * 60 * 1000; // 90 দিন আগে থেকে
+  for(let mi=0; mi<models.length; mi++){
+    const m = models[mi];
+    for(let r=0; r<2; r++){
+      const docId = `${m._id}_auto_${r+1}`;
+      const seed = (m._id.charCodeAt(r % m._id.length) + mi*7 + r*13) % 1000;
+      const name = names[(seed + r*11) % names.length];
+      const city = cities[(seed + r*5) % cities.length];
+      const rating = 4 + ((seed + r) % 2); // 4 বা 5
+      const text = texts[(seed + r*3) % texts.length];
+      const ts = new Date(startTs + ((seed + r*17) % 60) * 24 * 60 * 60 * 1000);
+      try{
+        const ref = db.collection(COLLECTION_REVIEWS).doc(docId);
+        const snap = await ref.get();
+        if(snap.exists){ skipped++; continue; }
+        await ref.set({
+          productId: m._id,
+          model: m.model,
+          phone: '017' + String(10000000 + ((seed + r*31) % 89999999)),
+          name: `${name} (${city})`,
+          rating,
+          text,
+          verified: true,
+          status: 'approved',
+          auto: true,
+          createdAt: firebase.firestore.Timestamp.fromDate(ts)
+        });
+        added++;
+      }catch(e){ console.warn('auto review fail', e); }
+    }
+  }
+  showToast(added ? `✅ ${added}টি অটো রিভিউ যোগ হয়েছে${skipped?' ('+skipped+' আগেই ছিল)':''}` : 'সব প্রোডাক্টে অটো রিভিউ আগেই আছে', 'ok');
 }
 
 // ============================================================
